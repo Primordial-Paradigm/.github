@@ -9,4 +9,4 @@ Independent game studio and web projects from New Delhi, India.
 ## Links
 - Website: [primordialparadigm.com](https://primordialparadigm.com)
 - LinkedIn: [Primordial Paradigm](https://www.linkedin.com/company/primordialparadigm/)
-- Email: [contact@primordialparadigm.com](mailto:contact@primordialparadigm.com)
+- Email: [contact@primordialparadigm.com](mailto:contact@primordialparadigm.com) (Backup: [primordialparadigm@gmail.com](mailto:primordialparadigm@gmail.com))
