@@ -1,16 +1,12 @@
 # Primordial Paradigm
 
-**Indie Game Studio & Digital Product Lab** — New Delhi, India
+Independent game studio and web projects from New Delhi, India.
 
-We design and build original mobile games, web utilities, and experimental digital products.
+## Current Projects
+- **Ninefold Chaos:** Mobile game in active development.
+- **[Universal Code Maker](https://universalcodemaker.com):** Web platform and developer tools.
 
----
-
-### 🚀 Active Projects
-- **Ninefold Chaos** — Mobile game currently in development.
-- **[Universal Code Maker](https://universalcodemaker.com)** — Web platform & tools.
-
-### 🔗 Connect With Us
-- **Website:** [primordialparadigm.com](https://primordialparadigm.com)
-- **LinkedIn:** [Primordial Paradigm](https://www.linkedin.com/company/primordialparadigm/)
-- **Contact:** [contact@primordialparadigm.com](mailto:contact@primordialparadigm.com)
+## Links
+- Website: [primordialparadigm.com](https://primordialparadigm.com)
+- LinkedIn: [Primordial Paradigm](https://www.linkedin.com/company/primordialparadigm/)
+- Email: [contact@primordialparadigm.com](mailto:contact@primordialparadigm.com)
